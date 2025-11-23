@@ -1,0 +1,162 @@
+.mentor-details-page {
+  max-width: 1150px;
+  margin: auto;
+  padding: 40px 20px;
+  font-family: Inter, sans-serif;
+}
+
+/* HEADER */
+.mentor-header {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.07);
+  border: 1px solid #e5e7eb;
+}
+
+.mentor-profile-img {
+  width: 135px;
+  height: 135px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.mentor-info h1 {
+  font-size: 34px;
+  margin-bottom: 4px;
+}
+
+.mentor-role {
+  font-size: 17px;
+  color: #64748b;
+  margin-bottom: 15px;
+}
+
+.mentor-meta {
+  display: flex;
+  gap: 20px;
+  font-size: 15px;
+  color: #475569;
+  margin-bottom: 15px;
+}
+
+.mentor-tags-large span {
+  background: #f1f5f9;
+  padding: 7px 14px;
+  border-radius: 20px;
+  margin-right: 6px;
+  font-size: 13px;
+  color: #475569;
+}
+
+.mentor-price-box {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.mentor-rate {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.mentor-rate span {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.book-btn {
+  background: #f97316;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.book-btn:hover {
+  background: #ea580c;
+}
+
+/* SECTIONS */
+.mentor-section {
+  background: white;
+  margin-top: 35px;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.mentor-section h2 {
+  margin-bottom: 20px;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+/* ABOUT */
+.mentor-about {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #475569;
+}
+
+/* EXPERIENCE */
+.exp-item {
+  margin-bottom: 25px;
+}
+
+.exp-item h3 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.exp-year {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.exp-item p {
+  margin-top: 5px;
+  font-size: 15px;
+  color: #455265;
+}
+
+/* REVIEWS */
+.review-card {
+  background: #f8fafc;
+  padding: 18px 20px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.review-card h4 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.review-rating {
+  font-size: 14px;
+  color: #f59e0b;
+}
+
+.review-card p {
+  margin-top: 6px;
+  color: #475569;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 800px) {
+  .mentor-header {
+    flex-direction: column;
+    text-align: center;
+  }
+}

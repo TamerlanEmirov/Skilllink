@@ -1,0 +1,200 @@
+/* Background + Glass */
+.hero {
+  width: 100%;
+  padding: 160px 0 180px;
+  position: relative;
+
+  background:
+    linear-gradient(rgba(255,255,255,0.82), rgba(255,255,255,0.82)),
+    url("https://images.unsplash.com/photo-1524178232363-1fb2b075b655?q=80")
+      center/cover no-repeat;
+
+  opacity: 0;
+  transform: translateY(40px);
+  transition: 0.8s ease;
+}
+
+.hero.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Soft Glow */
+.hero-glow {
+  position: absolute;
+  top: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 600px;
+  height: 140px;
+
+  background: radial-gradient(circle, rgba(37,99,235,0.45), transparent 70%);
+  filter: blur(60px);
+  z-index: 1;
+}
+
+.hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 25px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: relative;
+  z-index: 2;
+}
+
+/* LEFT */
+.hero-left {
+  flex: 1;
+  animation: fadeLeft 1s ease;
+}
+
+@keyframes fadeLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.hero-title {
+  font-size: 60px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero-title span {
+  color: #1d4ed8;
+  display: inline-block;
+  animation: textGlow 2s infinite alternate;
+}
+
+@keyframes textGlow {
+  from { text-shadow: 0 0 4px rgba(29,78,216,0.2); }
+  to   { text-shadow: 0 0 16px rgba(29,78,216,0.5); }
+}
+
+.hero-desc {
+  font-size: 19px;
+  color: #475569;
+  max-width: 480px;
+  margin-bottom: 32px;
+  animation: fadeUp 1.2s ease;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.hero-actions {
+  display: flex;
+  gap: 18px;
+  animation: fadeUp 1.3s ease;
+}
+
+.hero-btn-primary {
+  background: #1d4ed8;
+  color: white;
+  padding: 14px 32px;
+  border-radius: 12px;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.hero-btn-primary:hover {
+  background: #1e40af;
+  transform: translateY(-3px);
+}
+
+.hero-btn-secondary {
+  padding: 14px 32px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: white;
+  color: #334155;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+.hero-btn-secondary:hover {
+  background: #f1f5f9;
+  transform: translateY(-3px);
+}
+
+
+/* -------------------------------------- */
+/*        NEW ORBIT PARTICLE ANIMATION    */
+/* -------------------------------------- */
+
+.hero-right {
+  flex: 1;
+  position: relative;
+  height: 330px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.orbit {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(30,58,138,0.18);
+  animation: rotate 16s linear infinite;
+}
+
+.orbit1 {
+  width: 220px;
+  height: 220px;
+}
+
+.orbit2 {
+  width: 300px;
+  height: 300px;
+  animation-duration: 22s;
+}
+
+.orbit3 {
+  width: 380px;
+  height: 380px;
+  animation-duration: 28s;
+}
+
+.dot {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #1d4ed8;
+  border-radius: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+  box-shadow: 0 0 14px rgba(29,78,216,0.5);
+  animation: pulse 2.8s ease-in-out infinite;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%   { transform: translateX(-50%) scale(1); opacity: 0.9; }
+  50%  { transform: translateX(-50%) scale(1.25); opacity: 1; }
+  100% { transform: translateX(-50%) scale(1); opacity: 0.9; }
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-right {
+    display: none;
+  }
+  .hero-title {
+    font-size: 42px;
+  }
+}

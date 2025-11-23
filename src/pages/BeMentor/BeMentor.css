@@ -1,0 +1,230 @@
+/* PAGE */
+.mentor-page {
+  position: relative;
+  padding-bottom: 100px;
+  overflow: hidden;
+}
+
+/* FLOATING SHAPES */
+.floating-shape {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  filter: blur(120px);
+  z-index: -1;
+  animation: float 8s infinite ease-in-out;
+}
+
+.shape1 {
+  background: #4f8bff;
+  top: -80px;
+  left: -40px;
+}
+
+.shape2 {
+  background: #ff7a18;
+  bottom: -80px;
+  right: -40px;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-40px); }
+  100% { transform: translateY(0); }
+}
+
+/* HERO */
+.mentor-hero {
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.mentor-title {
+  font-size: 58px;
+  font-weight: 800;
+  background: linear-gradient(to right, #1e40af, #2563eb);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.mentor-sub {
+  font-size: 18px;
+  max-width: 650px;
+  margin: 12px auto 40px;
+  color: #475569;
+}
+
+/* BADGE CARDS */
+.mentor-badges {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.badge-card {
+  background: rgba(255,255,255,0.6);
+  border-radius: 18px;
+  padding: 28px;
+  transition: 0.35s ease;
+  backdrop-filter: blur(14px);
+}
+
+.badge-card:hover {
+  transform: translateY(-8px);
+}
+
+.badge-icon {
+  font-size: 34px;
+  color: #2563eb;
+  margin-bottom: 14px;
+}
+
+/* FORM SECTION */
+.mentor-form-section {
+  max-width: 760px;
+  margin: 90px auto;
+  padding: 0 20px;
+}
+
+.form-title {
+  font-size: 38px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* PROGRESS BAR */
+.progress {
+  width: 100%;
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 35px;
+  overflow: hidden;
+}
+
+.progress-line {
+  height: 100%;
+  background: linear-gradient(to right, #2563eb, #4f8bff);
+  transition: 0.5s;
+}
+
+/* INPUTS WITH ICONS */
+.input-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon svg {
+  position: absolute;
+  left: 12px;
+  font-size: 18px;
+  color: #64748b;
+}
+
+.input-icon input,
+.input-icon select {
+  padding-left: 40px !important;
+}
+
+/* FORM FIELDS */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+}
+
+input, textarea, select {
+  padding: 14px 16px;
+  font-size: 16px;
+  border-radius: 12px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  transition: 0.25s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37,99,235,0.25);
+}
+
+/* BUTTONS */
+.next-btn, .back-btn, .submit-btn {
+  padding: 14px 30px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+}
+
+.next-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.next-btn:hover {
+  background: #1d4ed8;
+}
+
+.back-btn {
+  background: #e2e8f0;
+}
+
+.submit-btn {
+  background: #ff7a18;
+  color: #fff;
+}
+
+.submit-btn:hover {
+  background: #f76800;
+}
+
+/* SUBMIT GLOW */
+.glow-btn {
+  box-shadow: 0 0 18px rgba(255,120,20,0.4);
+  transition: 0.3s;
+}
+
+.glow-btn:hover {
+  box-shadow: 0 0 30px rgba(255,120,20,0.6);
+}
+
+/* ANIMATIONS */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: 1s ease-out;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.fadeIn {
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+  .mentor-badges {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .mentor-badges {
+    grid-template-columns: 1fr;
+  }
+}
